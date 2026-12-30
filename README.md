@@ -36,3 +36,5 @@ All four extensions process data **100% locally on your device** without externa
 | **[ImageFit](https://github.com/KhietLabs/ImageFit)** | Zero-dependency native Windows x64 (C# WPF) batch photo resizer, **EXIF/GPS metadata sanitizer**, marketplace 1:1 / 16:9 presets, and deterministic binary-search **Max-KB JPEG optimizer**. | [Download v0.3.0 ZIP](https://github.com/KhietLabs/ImageFit/releases/tag/v0.3.0) · [Guide](https://khietlabs.github.io/imagefit/) |
 
 © 2026 KhietLabs. All rights reserved.
+
+- **[KhietLabs DMARC Desk](https://github.com/KhietLabs/DMARC-Desk)** (1.0.0 · [Live Studio](https://khietlabs.github.io/dmarcdesk/)) — Local-first multi-tenant DMARC aggregate XML/GZ/ZIP period comparator & isolated client brief exporter for IT teams and MSPs (RFC 9989 alignment, zero cross-tenant contamination gate, Web Crypto Ed25519 offline licensing).
