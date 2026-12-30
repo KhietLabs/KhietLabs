@@ -1,4 +1,4 @@
-﻿[![KhietLabs · Security Operations & Local-First Tools](https://khietlabs.github.io/banner.png)](https://khietlabs.github.io/)
+[![KhietLabs · Security Operations & Local-First Tools](https://khietlabs.github.io/banner.png)](https://khietlabs.github.io/)
 
 # KhietLabs
 
@@ -20,19 +20,19 @@ Self-hosted security operations software and zero-telemetry desktop & browser ut
 
 All four extensions process data **100% locally on your device** without external accounts or analytics telemetry, with full Manifest V3 open-source code and automated CI on GitHub:
 
-| Extension | Highlights (0.2.0) | Install & Source |
+| Extension | Highlights (0.3.0) | Install & Source |
 | --- | --- | --- |
-| **[LinkCleaner](https://github.com/KhietLabs/LinkCleaner)** | Detect **Punycode/IDN homograph phishing domains**, unwrap redirects (Google, Outlook SafeLinks), and strip tracking parameters locally. | [Microsoft Edge Store](https://microsoftedge.microsoft.com/addons/detail/ndahmckhcgojhiiikgcahkmpdkmkpjmi) · [Release v0.2.0](https://github.com/KhietLabs/LinkCleaner/releases/tag/v0.2.0) · [Guide](https://khietlabs.github.io/linkcleaner/) |
-| **[DownloadOrganizer](https://github.com/KhietLabs/DownloadOrganizer)** | **Quarantine disguised double-extension executables** (*.pdf.exe), preview deterministic routing rules, and export/import JSON rule backups. | [Release v0.2.0](https://github.com/KhietLabs/DownloadOrganizer/releases/tag/v0.2.0) · [Guide](https://khietlabs.github.io/downloadorganizer/) |
-| **[TabManager](https://github.com/KhietLabs/TabManager)** | **1-click duplicate tab cleanup** (preserving pinned tabs), Markdown tab-list export, and selective session restore with pin states. | [Chrome Web Store](https://chromewebstore.google.com/detail/khietlabs-tabmanager/elpiimniechpoamkdiienpnhandfeidj) · [Release v0.2.0](https://github.com/KhietLabs/TabManager/releases/tag/v0.2.0) · [Guide](https://khietlabs.github.io/tabmanager/) |
-| **[MediaControl](https://github.com/KhietLabs/MediaControl)** | Per-player playback speed & volume profiles, **Picture-in-Picture (PiP)** toggle, and local Web Audio EQ with **Speech & Night Limiter** presets. | [Chrome Web Store](https://chromewebstore.google.com/detail/khietlabs-mediacontrol/ipfiachkcgabdaeipipdmmcomigpnljo) · [Release v0.2.0](https://github.com/KhietLabs/MediaControl/releases/tag/v0.2.0) · [Guide](https://khietlabs.github.io/mediacontrol/) |
+| **[LinkCleaner](https://github.com/KhietLabs/LinkCleaner)** | Detect **Punycode/IDN homograph phishing domains**, unwrap redirects (Google, Outlook SafeLinks), and strip tracking parameters locally. | [Microsoft Edge Store](https://microsoftedge.microsoft.com/addons/detail/ndahmckhcgojhiiikgcahkmpdkmkpjmi) · [Release v0.3.0](https://github.com/KhietLabs/LinkCleaner/releases/tag/v0.3.0) · [Guide](https://khietlabs.github.io/linkcleaner/) |
+| **[DownloadOrganizer](https://github.com/KhietLabs/DownloadOrganizer)** | **Quarantine disguised double-extension executables** (*.pdf.exe), preview deterministic routing rules, and export/import JSON rule backups. | [Release v0.3.0](https://github.com/KhietLabs/DownloadOrganizer/releases/tag/v0.3.0) · [Guide](https://khietlabs.github.io/downloadorganizer/) |
+| **[TabManager](https://github.com/KhietLabs/TabManager)** | **1-click duplicate tab cleanup** (preserving pinned tabs), Markdown tab-list export, and selective session restore with pin states. | [Chrome Web Store](https://chromewebstore.google.com/detail/khietlabs-tabmanager/elpiimniechpoamkdiienpnhandfeidj) · [Release v0.3.0](https://github.com/KhietLabs/TabManager/releases/tag/v0.3.0) · [Guide](https://khietlabs.github.io/tabmanager/) |
+| **[MediaControl](https://github.com/KhietLabs/MediaControl)** | Per-player playback speed & volume profiles, **Picture-in-Picture (PiP)** toggle, and local Web Audio EQ with **Speech & Night Limiter** presets. | [Chrome Web Store](https://chromewebstore.google.com/detail/khietlabs-mediacontrol/ipfiachkcgabdaeipipdmmcomigpnljo) · [Release v0.3.0](https://github.com/KhietLabs/MediaControl/releases/tag/v0.3.0) · [Guide](https://khietlabs.github.io/mediacontrol/) |
 
 ---
 
 ## Native Windows Desktop Utilities
 
-| Application | Highlights (0.2.0) | Download & Source |
+| Application | Highlights (0.3.0) | Download & Source |
 | --- | --- | --- |
-| **[ImageFit](https://github.com/KhietLabs/ImageFit)** | Zero-dependency native Windows x64 (C# WPF) batch photo resizer, **EXIF/GPS metadata sanitizer**, marketplace 1:1 / 16:9 presets, and deterministic binary-search **Max-KB JPEG optimizer**. | [Download v0.2.0 ZIP](https://github.com/KhietLabs/ImageFit/releases/tag/v0.2.0) · [Guide](https://khietlabs.github.io/imagefit/) |
+| **[ImageFit](https://github.com/KhietLabs/ImageFit)** | Zero-dependency native Windows x64 (C# WPF) batch photo resizer, **EXIF/GPS metadata sanitizer**, marketplace 1:1 / 16:9 presets, and deterministic binary-search **Max-KB JPEG optimizer**. | [Download v0.3.0 ZIP](https://github.com/KhietLabs/ImageFit/releases/tag/v0.3.0) · [Guide](https://khietlabs.github.io/imagefit/) |
 
 © 2026 KhietLabs. All rights reserved.
