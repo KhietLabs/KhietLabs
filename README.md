@@ -1,40 +1,40 @@
-[![KhietLabs · Security Operations & Local-First Tools](https://khietlabs.github.io/banner.png)](https://khietlabs.github.io/)
+﻿[![KhietLabs · Security Operations & Local-First Tools](https://khietlabs.github.io/banner.png)](https://khietlabs.github.io/)
 
 # KhietLabs
 
-Self-hosted security operations software and zero-telemetry desktop & browser utilities engineered for defensive reliability, local data ownership, and bilingual (English / Vietnamese) workflows.
+**Zero-telemetry security operations platforms, local-first B2B audit studios, and minimal-permission Manifest V3 browser utilities** — engineered for defensive reliability, cryptographic offline licensing (`Ed25519`), and bilingual (`EN` / `VI`) engineering teams.
 
-[Product Catalog](https://khietlabs.github.io/) · [Trang chủ Tiếng Việt](https://khietlabs.github.io/vi.html) · [Support](mailto:khietlabs@gmail.com)
-
----
-
-## Flagship Security & Operations Platform
-
-| Platform | Overview | Links |
-| --- | --- | --- |
-| **[KhietLabs Ops](https://github.com/KhietLabs/KhietLabs-Ops)** (20.1) | Accountable **NOC/SOC shift handover, incident evidence reconciliation & SLA late-risk forecasting** (FastAPI, React 19, TypeScript, SQLite encrypted via Windows DPAPI & Linux AES-256-GCM, anti-SSRF Zabbix 7 / Wazuh connectors, mTLS 1.3 multi-station control plane, Webhook alerts, Ed25519 offline licensing, Docker & Windows x64). | [Live Demo](https://khietlabs-ops.khietlabs.workers.dev/) · [Architecture & Threat Model](https://github.com/KhietLabs/KhietLabs-Ops/blob/main/docs/ARCHITECTURE.md) · [Free Worksheet](https://khietlabs-ops.khietlabs.workers.dev/mau-ban-giao-ca) |
+[**Official Studio Catalog (EN)**](https://khietlabs.github.io/) · [**Trang chủ Tiếng Việt**](https://khietlabs.github.io/vi.html) · [**Gumroad Storefront**](https://khietlabs.gumroad.com/) · [**Engineering Blog (DEV)**](https://dev.to/khietlabs) · [**Contact**](mailto:khietlabs@gmail.com)
 
 ---
 
-## Browser Security & Productivity Extensions (Chrome & Microsoft Edge)
+## 1. Commercial Security & Operations Platforms (Local-First · Zero Cloud Upload)
 
-All four extensions process data **100% locally on your device** without external accounts or analytics telemetry, with full Manifest V3 open-source code and automated CI on GitHub:
-
-| Extension | Highlights (0.3.0) | Install & Source |
+| Platform | Engineering Architecture & Capabilities | Try Live & Get Pro |
 | --- | --- | --- |
-| **[LinkCleaner](https://github.com/KhietLabs/LinkCleaner)** | Detect **Punycode/IDN homograph phishing domains**, unwrap redirects (Google, Outlook SafeLinks), and strip tracking parameters locally. | [Microsoft Edge Store](https://microsoftedge.microsoft.com/addons/detail/ndahmckhcgojhiiikgcahkmpdkmkpjmi) · [Release v0.3.0](https://github.com/KhietLabs/LinkCleaner/releases/tag/v0.3.0) · [Guide](https://khietlabs.github.io/linkcleaner/) |
-| **[DownloadOrganizer](https://github.com/KhietLabs/DownloadOrganizer)** | **Quarantine disguised double-extension executables** (*.pdf.exe), preview deterministic routing rules, and export/import JSON rule backups. | [Release v0.3.0](https://github.com/KhietLabs/DownloadOrganizer/releases/tag/v0.3.0) · [Guide](https://khietlabs.github.io/downloadorganizer/) |
-| **[TabManager](https://github.com/KhietLabs/TabManager)** | **1-click duplicate tab cleanup** (preserving pinned tabs), Markdown tab-list export, and selective session restore with pin states. | [Chrome Web Store](https://chromewebstore.google.com/detail/khietlabs-tabmanager/elpiimniechpoamkdiienpnhandfeidj) · [Release v0.3.0](https://github.com/KhietLabs/TabManager/releases/tag/v0.3.0) · [Guide](https://khietlabs.github.io/tabmanager/) |
-| **[MediaControl](https://github.com/KhietLabs/MediaControl)** | Per-player playback speed & volume profiles, **Picture-in-Picture (PiP)** toggle, and local Web Audio EQ with **Speech & Night Limiter** presets. | [Chrome Web Store](https://chromewebstore.google.com/detail/khietlabs-mediacontrol/ipfiachkcgabdaeipipdmmcomigpnljo) · [Release v0.3.0](https://github.com/KhietLabs/MediaControl/releases/tag/v0.3.0) · [Guide](https://khietlabs.github.io/mediacontrol/) |
+| **[KhietLabs Ops](https://github.com/KhietLabs/KhietLabs-Ops)** (`v20.1.0`) | **Self-Hosted NOC/SOC Shift Handover & SLA Forecasting Control Room.** Read-only **Zabbix 7** & **Wazuh** ingestion, **4.5 ms** sequential per-analyst SLA breach-risk forecasting, two-party `offer -> accept` shift accountability, **DPAPI + AES-256-GCM** encrypted vault, **TOTP 2FA**, **mTLS 1.3**, SSRF-hardened webhooks, and Docker / Windows x64 packages. | [**Live Control Room Demo**](https://khietlabs-ops.khietlabs.workers.dev/)<br>[**Pro License ($79–$899)**](https://khietlabs.gumroad.com/l/khietlabs-ops)<br>[**Release v20.1.0**](https://github.com/KhietLabs/KhietLabs-Ops/releases/tag/v20.1.0) |
+| **[KhietLabs Extension Review](https://github.com/KhietLabs/Extension-Review)** (`v1.0.0`) | **Fleet MV3 Browser Extension Permission-Drift & Supply-Chain Auditor.** Compares Period A vs. Period B snapshots offline across **osquery**, **NinjaOne (`ER1.`)**, and **Microsoft Intune** Proactive Remediations. Features the **42-API `ER-MV3-1` risk matrix**, host-wildcard containment algebra, silent same-version `manifest.json` hash tamper detection, `SCOPE_GAP` truncation guard, and four-eyes (`Owner != Reviewer`) CSV/HTML audit register. | [**Open Zero-Upload Web Studio**](https://khietlabs.github.io/extensionreview/)<br>[**Pro License ($79)**](https://khietlabs.gumroad.com/l/extension-review)<br>[**Release v1.0.0**](https://github.com/KhietLabs/Extension-Review/releases/tag/v1.0.0) |
+| **[KhietLabs DMARC Desk](https://github.com/KhietLabs/DMARC-Desk)** (`v1.0.0`) | **Multi-Tenant RFC 9989 Email Authentication Comparator for IT & MSPs.** Diffs two periods of DMARC aggregate XML/GZ/ZIP reports 100% locally without mailbox or DNS access. Separates raw 3rd-party ESP `SPF`/`DKIM` passes from true **RFC 9989** `Header-From` alignment, guards against XXE/zip-bombs, and blocks cross-client data leaks. | [**Open Zero-Upload Web Studio**](https://khietlabs.github.io/dmarcdesk/)<br>[**Pro License ($59)**](https://khietlabs.gumroad.com/l/dmarc-desk)<br>[**Release v1.0.0**](https://github.com/KhietLabs/DMARC-Desk/releases/tag/v1.0.0) |
 
 ---
 
-## Native Windows Desktop Utilities
+## 2. Browser Security & Productivity Suite (Manifest V3 · `v0.4.0` · 0 Bytes Telemetry)
 
-| Application | Highlights (0.3.0) | Download & Source |
+| Extension | Highlights | Official Store Listings & Releases |
 | --- | --- | --- |
-| **[ImageFit](https://github.com/KhietLabs/ImageFit)** | Zero-dependency native Windows x64 (C# WPF) batch photo resizer, **EXIF/GPS metadata sanitizer**, marketplace 1:1 / 16:9 presets, and deterministic binary-search **Max-KB JPEG optimizer**. | [Download v0.3.0 ZIP](https://github.com/KhietLabs/ImageFit/releases/tag/v0.3.0) · [Guide](https://khietlabs.github.io/imagefit/) |
+| **[MediaControl](https://github.com/KhietLabs/MediaControl)** (`v0.4.0`) | **Chameleon Album-Art Vinyl Turntable** with 360° chasing Car-LED Ambilight across YouTube & Spotify Web, Cinema Dimmer, Precision A–B Loop, Clean PNG Frame Capture, and **600% Web Audio preamp** with Night Limiter EQ. | [**Chrome Web Store**](https://chromewebstore.google.com/detail/khietlabs-mediacontrol/ipfiachkcgabdaeipipdmmcomigpnljo) · [**Microsoft Edge Add-ons**](https://microsoftedge.microsoft.com/addons/detail/ofkeegomjehpbhebipdmfkgbniejdfip) · [**Release v0.4.0**](https://github.com/KhietLabs/MediaControl/releases/tag/v0.4.0) |
+| **[LinkCleaner](https://github.com/KhietLabs/LinkCleaner)** (`v0.4.0`) | Bulk multi-link chat message & URL tracker sanitizer, **100% offline ISO/IEC 18004 SVG QR code generator**, Google & Outlook SafeLinks unwrapper, and **Punycode (`xn--`) IDN homograph phishing shield**. | [**Microsoft Edge Add-ons**](https://microsoftedge.microsoft.com/addons/detail/ndahmckhcgojhiiikgcahkmpdkmkpjmi) · [**Firefox Add-ons (AMO)**](https://addons.mozilla.org/en-US/firefox/addon/khietlabs-linkcleaner/) · [**Release v0.4.0**](https://github.com/KhietLabs/LinkCleaner/releases/tag/v0.4.0) |
+| **[TabManager](https://github.com/KhietLabs/TabManager)** (`v0.4.0`) | **1-Click Hibernate Background Tabs** (`chrome.tabs.discard` RAM recovery), Auto-Group by Domain, pin-safe duplicate cleanup, Markdown link export, and local selective session snapshots. | [**Chrome Web Store**](https://chromewebstore.google.com/detail/khietlabs-tabmanager/elpiimniechpoamkdiienpnhandfeidj) · [**Release v0.4.0**](https://github.com/KhietLabs/TabManager/releases/tag/v0.4.0) · [**Guide**](https://khietlabs.github.io/tabmanager/) |
+| **[DownloadOrganizer](https://github.com/KhietLabs/DownloadOrganizer)** (`v0.3.0`) | Automated **double-extension disguised malware quarantine** (`*.pdf.exe`, `*.jpg.scr` -> `Quarantine/`), live deterministic folder-routing simulator, and JSON policy backup. | [**Release v0.3.0**](https://github.com/KhietLabs/DownloadOrganizer/releases/tag/v0.3.0) · [**Guide**](https://khietlabs.github.io/downloadorganizer/) |
 
-© 2026 KhietLabs. All rights reserved.
+---
 
-- **[KhietLabs DMARC Desk](https://github.com/KhietLabs/DMARC-Desk)** (1.0.0 · [Live Studio](https://khietlabs.github.io/dmarcdesk/)) — Local-first multi-tenant DMARC aggregate XML/GZ/ZIP period comparator & isolated client brief exporter for IT teams and MSPs (RFC 9989 alignment, zero cross-tenant contamination gate, Web Crypto Ed25519 offline licensing).
+## 3. Native Windows Desktop Utility
+
+| Application | Highlights | Download & Checksum |
+| --- | --- | --- |
+| **[ImageFit](https://github.com/KhietLabs/ImageFit)** (`v0.2.0`) | Zero-dependency **60 KB** native Windows 10/11 x64 batch photo resizer, automatic **EXIF & GPS metadata stripper**, 1:1 / 16:9 / 4:3 presets, and binary-search **Max-KB JPEG optimizer**. | [**Download Windows x64 (`v0.2.0`)**](https://github.com/KhietLabs/ImageFit/releases/tag/v0.2.0) · [**Guide & SHA-256**](https://khietlabs.github.io/imagefit/) |
+
+---
+
+© 2026 KhietLabs · `khietlabs@gmail.com`
